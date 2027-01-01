@@ -1,0 +1,5 @@
+company,allowed,blocked,days_since_contact,category_match,dealer_network,source
+Sample A,yes,no,30,yes,yes,https://a.example/dealers
+Sample B,yes,no,29,yes,yes,https://b.example/dealers
+Sample C,yes,no,never,yes,unknown,https://c.example/shop
+Sample D,yes,yes,90,yes,yes,https://d.example/dealers
